@@ -1,4 +1,4 @@
-//! Synthesized by DecodeIQ CodeTruth Engine — DARPA TRACTOR Target: `div_euclid_lib`
+//! Synthesized by DecodeIQ CodeTruth Engine â€” DARPA TRACTOR Target: `div_euclid_lib`
 //! Core algorithmic module enforces `#![forbid(unsafe_code)]`.
 
 pub mod safe_core {

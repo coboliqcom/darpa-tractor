@@ -1,4 +1,4 @@
-//! Synthesized by DecodeIQ CodeTruth Engine — DARPA TRACTOR Target: `crc16_lib`
+//! Synthesized by DecodeIQ CodeTruth Engine â€” DARPA TRACTOR Target: `crc16_lib`
 //! Pillar A: `.rodata` Lookup Table (`TFLAC_CRC16_TABLES`)
 //! Pillar B: Slice Window (`chunks_exact(8)`) replacing raw C pointer stepping (`d += 8`, `*d++`).
 
