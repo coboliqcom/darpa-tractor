@@ -1,4 +1,4 @@
-//! Synthesized by DecodeIQ CodeTruth Engine â€” DARPA TRACTOR Target: `flip_horizontal_lib`
+//! Synthesized by DecodeIQ CodeTruth Engine Ă˘â‚¬â€ť DARPA TRACTOR Target: `flip_horizontal_lib`
 //! Eliminates dual mutable pointer aliasing (`*a` and `*b`) via safe 2D row splitting (`split_at_mut` / `chunks_exact_mut`).
 
 #[repr(C)]

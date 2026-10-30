@@ -1,4 +1,4 @@
-//! Synthesized by DecodeIQ CodeTruth Engine â€” DARPA TRACTOR Target: `contrast_ratio_lib`
+//! Synthesized by DecodeIQ CodeTruth Engine Ă˘â‚¬â€ť DARPA TRACTOR Target: `contrast_ratio_lib`
 //! Pure mathematical WCAG luminance & contrast ratio in 100% Safe Rust (`#![forbid(unsafe_code)]`).
 
 #[repr(C)]

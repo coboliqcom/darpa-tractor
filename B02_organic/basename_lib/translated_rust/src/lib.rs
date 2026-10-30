@@ -1,4 +1,4 @@
-//! Synthesized by DecodeIQ CodeTruth Engine â€” DARPA TRACTOR Target: `basename_lib` (Battery 02)
+//! Synthesized by DecodeIQ CodeTruth Engine Ă˘â‚¬â€ť DARPA TRACTOR Target: `basename_lib` (Battery 02)
 //! Replaces dual `strrchr` pointer comparisons (`s1 > s2 ? s1 + 1 : s2 + 1`) with safe slice offset calculation.
 
 pub mod safe_core {

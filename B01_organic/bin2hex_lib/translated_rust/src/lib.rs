@@ -1,4 +1,4 @@
-//! Synthesized by DecodeIQ CodeTruth Engine â€” DARPA TRACTOR Target: `bin2hex_lib`
+//! Synthesized by DecodeIQ CodeTruth Engine Ă˘â‚¬â€ť DARPA TRACTOR Target: `bin2hex_lib`
 //! Constant-time branchless hexadecimal encoder in 100% Safe Rust.
 
 pub mod safe_core {

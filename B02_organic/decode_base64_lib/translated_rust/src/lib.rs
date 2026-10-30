@@ -1,4 +1,4 @@
-//! Synthesized by DecodeIQ CodeTruth Engine â€” DARPA TRACTOR Target: `decode_base64_lib` (Battery 02)
+//! Synthesized by DecodeIQ CodeTruth Engine Ă˘â‚¬â€ť DARPA TRACTOR Target: `decode_base64_lib` (Battery 02)
 //! Eliminates raw `calloc`/`malloc`/`free` and pointer stepping `*p++` via safe iterator chunking.
 
 pub mod safe_core {

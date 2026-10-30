@@ -1,4 +1,4 @@
-//! Synthesized by DecodeIQ CodeTruth Engine â€” DARPA TRACTOR Milestone Project `P00_perlin_noise`
+//! Synthesized by DecodeIQ CodeTruth Engine Ă˘â‚¬â€ť DARPA TRACTOR Milestone Project `P00_perlin_noise`
 //! 100% Safe Rust (`#![forbid(unsafe_code)]`) across the entire crate (0 FFI unsafe, 0 Core unsafe).
 #![forbid(unsafe_code)]
 

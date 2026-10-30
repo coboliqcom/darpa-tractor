@@ -1,4 +1,4 @@
-//! Synthesized by DecodeIQ CodeTruth Engine â€” DARPA TRACTOR Target: `float2half_lib`
+//! Synthesized by DecodeIQ CodeTruth Engine Ă˘â‚¬â€ť DARPA TRACTOR Target: `float2half_lib`
 //! Replaces C `union { float flt; uint32_t num; }` type-punning (`AccessToUnionField`) with safe `f32::to_bits()`.
 
 pub mod safe_core {
